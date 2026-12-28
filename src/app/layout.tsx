@@ -1,3 +1,4 @@
+// Feliz Ano Novo!
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
